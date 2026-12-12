@@ -4,8 +4,8 @@ I'm a **Software Developer** based in **Petaling Jaya, Selangor, Malaysia 🇲�
 
 Outside work I make **browser games** that run on desktop and phone. You can play all of them below.
 
-🌐 **Portfolio:** [Aznal Anas](https://lanza00.github.io/portfolio)
-💼 **LinkedIn:** [Aznal Anas](https://www.linkedin.com/in/aznalanas)
+🌐 **Portfolio:** [lanza00.github.io/portfolio](https://lanza00.github.io/portfolio)
+💼 **LinkedIn:** [in/aznalanas](https://www.linkedin.com/in/aznalanas)
 
 ---
 
@@ -40,6 +40,7 @@ Outside work I make **browser games** that run on desktop and phone. You can pla
 
 | Game | What it is | Built with | Links |
 |---|---|---|---|
+| [**Kampung Quest**](https://github.com/Lanza00/kampung-quest) | Bilingual (BM / English) maths game for Malaysian Primary 1 to 3 kids. Pick an animal friend, walk around the kampung and play Math Market: count fruit, buy fruit and give change in ringgit. No game over, just hints and stars | React, TypeScript, Vite, Tailwind CSS, Vitest | [Play](https://lanza00.github.io/kampung-quest/) · [Code](https://github.com/Lanza00/kampung-quest) |
 | [**Gridlock Garden**](https://github.com/Lanza00/gridlock-garden) | Cosy block puzzle. Drag pastel garden tiles onto an 8×8 bed and clear full rows and columns. Combos, hints, one undo, four themes, stats, and installs as an app that plays offline. Made with Claude | Phaser 3, TypeScript, Vite, Vitest | [Play](https://lanza00.github.io/gridlock-garden/) · [Code](https://github.com/Lanza00/gridlock-garden) |
 | [**Apex Club**](https://github.com/Lanza00/apex-club) | Top-down rally racer. Beat three computer drivers over three laps on Pinecrest Circuit. Keyboard or touch, saves your best lap. Made with ChatGPT Astra | Phaser, TypeScript, Vite | [Play](https://lanza00.github.io/apex-club/dist/) · [Code](https://github.com/Lanza00/apex-club) |
 | [**Wonderland Mini-Game**](https://github.com/Lanza00/mini-game-v1) | Alice in Wonderland party game. Put the missing piece back on the character without looking, guided by your team | HTML5 Canvas, JavaScript | [Play](https://lanza00.github.io/mini-game-v1/) · [Code](https://github.com/Lanza00/mini-game-v1) |
